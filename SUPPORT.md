@@ -1,8 +1,9 @@
 # Hỗ trợ — LILY Repository Sync Governor
 
 ## Kênh hỗ trợ
-- [SẾP ĐIỀN: Zalo / email / trang chủ]
-- Giờ trả lời: [SẾP ĐIỀN]
+- Email: hegocoffee@gmail.com
+- Zalo: LILY MOOON NETWORK
+- Giờ trả lời: 9:00–18:00, thứ Hai đến thứ Sáu (giờ Việt Nam), trừ ngày lễ. Thường trả lời trong 1 ngày làm việc.
 
 ## Khi báo lỗi, gửi kèm
 - Phiên bản skill (dòng đầu tệp `SKILL.md`, ví dụ `3.3.0`).
@@ -16,6 +17,8 @@
 ---
 
 # Support (English)
-- Channel: [SẾP ĐIỀN]
+- Email: hegocoffee@gmail.com
+- Zalo: LILY MOOON NETWORK
+- Hours: 9:00–18:00 Monday to Friday, Vietnam time (UTC+7), except public holidays. Replies usually within 1 business day.
 - When reporting a bug, include the skill version, Windows version, AI platform, and the error `message`/code from the JSON output.
 - Never send or post tokens, `.env` files, keys or service-account files.

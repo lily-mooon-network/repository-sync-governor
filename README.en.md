@@ -33,14 +33,16 @@ You chat with an AI (Claude, OpenAI Codex or Google Antigravity); the skill runs
 
 ## Buy and install
 
-1. Purchase: [SẾP ĐIỀN — sales channel, price]
+1. Purchase: contact the publisher via the channel in [SUPPORT.md](SUPPORT.md) for a quote and payment instructions.
 2. You receive `AGT_032_LILY_Repository_Sync_Governor_TM_v<version>.zip` with a `.sha256` file.
 3. Verify the file before extracting (see [SECURITY.md](SECURITY.md)).
 4. Extract into your AI platform's skills folder, reopen the chat, type `start`.
 
 ## Pricing
 
-[SẾP ĐIỀN]
+| Edition | Use | Updates and support | Price |
+|---|---|---|---|
+| Commercial (TM) | One buyer, on machines they control | 12 months | Contact us |
 
 ## Your data
 

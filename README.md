@@ -33,14 +33,16 @@ Bạn chat với AI (Claude, OpenAI Codex hoặc Google Antigravity), skill ch�
 
 ## Cách mua và cài đặt
 
-1. Mua gói: [SẾP ĐIỀN — kênh bán, giá]
+1. Mua gói: nhắn nhà phát hành qua kênh trong [SUPPORT.md](SUPPORT.md) để nhận báo giá và hướng dẫn thanh toán.
 2. Bạn nhận tệp `AGT_032_LILY_Repository_Sync_Governor_TM_v<phiên bản>.zip` kèm tệp `.sha256`.
 3. Kiểm tệp sạch trước khi giải nén (xem [SECURITY.md](SECURITY.md)).
 4. Giải nén vào thư mục skill của nền tảng AI, mở lại phiên chat, gõ `bắt đầu`.
 
 ## Bảng giá
 
-[SẾP ĐIỀN]
+| Gói | Quyền dùng | Cập nhật và hỗ trợ | Giá |
+|---|---|---|---|
+| Thương mại (TM) | 1 người mua, trên các máy người đó tự quản lý | 12 tháng | Liên hệ |
 
 ## An toàn dữ liệu
 
