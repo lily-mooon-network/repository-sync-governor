@@ -23,8 +23,33 @@ Trong phạm vi pháp luật cho phép, phần mềm được cung cấp "nguyê
 ## 7. Chấm dứt
 Quyền sử dụng tự chấm dứt khi vi phạm điều khoản.
 
+Khi bản tiếng Việt và bản tiếng Anh khác nhau, bản tiếng Việt có giá trị.
+
 ---
 
-# End User License Agreement (EULA) — summary in English
+# End User License Agreement (EULA) — LILY Repository Sync Governor
 
-The software is licensed, not sold. Buyers may install and use it for their own projects on machines they control, under the edition purchased. Without written permission you may not copy, redistribute, resell, rent, sublicense, publish the source code, reverse-engineer it to build a competing product, or remove copyright notices. Internal modifications are allowed; modified copies may not be distributed. Purchases include 12 months of updates and support; the last version received may be used indefinitely. A full refund is available within 7 days of delivery if the software does not run on a machine meeting the stated requirements and the publisher cannot fix it. No refunds for change of mind after delivery. Statutory consumer rights are not affected. To the extent permitted by law, the software is provided "AS IS", without warranty; the publisher is not liable for any damages, including loss of data or repository content. Always keep your own backups. The license ends automatically on breach. Where the Vietnamese and English versions differ, the Vietnamese version prevails.
+Terms version: 1.0 · Effective from: 2026-12-25 · Publisher: LILY MOOON NETWORK
+
+## 1. License grant
+The software is licensed, not sold. Buyers who purchase an edition from the publisher (or an authorized reseller) may install and use it for their own projects, on machines they control, under the edition purchased.
+
+## 2. Restrictions
+Without the publisher's written consent, you may not: copy, redistribute, resell, rent, sublicense, publish the source code, reverse-engineer the software to build a competing product, or remove copyright notices.
+
+## 3. Modifications
+You may modify the software for internal use. You may not distribute modified copies.
+
+## 4. Updates and support
+Updates and support follow the edition purchased: the buyer receives, free of charge, every update released within 12 months of the purchase date, and is supported with installation and troubleshooting during that time. After 12 months the buyer may keep using the versions already received, with no time limit. Support does not include writing custom features, repairing the buyer's repositories, or faults caused by the buyer's own modifications to the software.
+
+## 5. Refunds
+Within 7 days of the date the files are delivered, the buyer receives a full refund if the software does not run on a machine that meets the requirements stated in the README and the publisher cannot fix it. To get a refund, the buyer reports the fault with the information listed in SUPPORT.md and deletes the software after receiving the money. No refunds for a change of mind after the files have been received. This provision does not reduce consumers' rights under the law.
+
+## 6. No warranty
+To the extent permitted by law, the software is provided "AS IS", without warranty of any kind. The publisher is not liable for damages arising from its use, including loss of data or repository content. Always keep your own backups.
+
+## 7. Termination
+The license ends automatically if you breach these terms.
+
+Where the Vietnamese and English versions differ, the Vietnamese version prevails.

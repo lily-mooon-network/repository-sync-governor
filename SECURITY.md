@@ -20,5 +20,22 @@ Báo riêng qua kênh trong [SUPPORT.md](SUPPORT.md), không đăng công khai t
 
 ---
 
-# Verify your download (English)
-Compare `Get-FileHash <zip> -Algorithm SHA256` with the `.sha256` file, then optionally run `python scripts/package032.py verify <zip>`. Report vulnerabilities privately via the channel in SUPPORT.md.
+# Verify your download — LILY Repository Sync Governor (English)
+
+## Check the installer file before extracting
+Each package comes with a `.sha256` file. In PowerShell:
+
+```powershell
+Get-FileHash .\AGT_032_LILY_Repository_Sync_Governor_TM_v3.3.0.zip -Algorithm SHA256
+```
+
+Compare the printed value with the one in the `.sha256` file. If they differ, do not use the file and tell the publisher.
+
+After extracting, you can check the whole package (every file has a hash in `LILY_PACKAGE_MANIFEST.json`):
+
+```text
+python scripts/package032.py verify <zip file>
+```
+
+## Report a vulnerability
+Report it privately via the channel in [SUPPORT.md](SUPPORT.md); do not post it publicly in Issues.
