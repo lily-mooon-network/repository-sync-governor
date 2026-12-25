@@ -1,8 +1,6 @@
 # Điều khoản sử dụng phần mềm (EULA) — LILY Repository Sync Governor
 
-> **BẢN NHÁP — CHỜ DUYỆT.** Điều khoản pháp lý phải được nhà phát hành duyệt trước khi công khai.
-
-Phiên bản điều khoản: nháp 2026-12-25 · Nhà phát hành: LILY MOOON NETWORK
+Phiên bản điều khoản: 1.0 · Hiệu lực từ: 2026-12-25 · Nhà phát hành: LILY MOOON NETWORK
 
 ## 1. Cấp quyền
 Phần mềm được cấp quyền sử dụng, không bán đứt. Người mua gói từ nhà phát hành (hoặc đại lý được ủy quyền) được cài và dùng cho dự án của chính mình, trên máy mình quản lý, theo đúng gói đã mua.
@@ -28,7 +26,5 @@ Quyền sử dụng tự chấm dứt khi vi phạm điều khoản.
 ---
 
 # End User License Agreement (EULA) — summary in English
-
-> **DRAFT — PENDING APPROVAL.**
 
 The software is licensed, not sold. Buyers may install and use it for their own projects on machines they control, under the edition purchased. Without written permission you may not copy, redistribute, resell, rent, sublicense, publish the source code, reverse-engineer it to build a competing product, or remove copyright notices. Internal modifications are allowed; modified copies may not be distributed. Purchases include 12 months of updates and support; the last version received may be used indefinitely. A full refund is available within 7 days of delivery if the software does not run on a machine meeting the stated requirements and the publisher cannot fix it. No refunds for change of mind after delivery. Statutory consumer rights are not affected. To the extent permitted by law, the software is provided "AS IS", without warranty; the publisher is not liable for any damages, including loss of data or repository content. Always keep your own backups. The license ends automatically on breach. Where the Vietnamese and English versions differ, the Vietnamese version prevails.
