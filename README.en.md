@@ -2,7 +2,7 @@
 
 An AI assistant skill that keeps all your code repositories consistently named, safely synced with GitHub, and ready to publish or sell when you choose.
 
-![Version](https://img.shields.io/badge/version-3.3.0-blue) ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-informational) ![License](https://img.shields.io/badge/license-commercial-lightgrey)
+![Version](https://img.shields.io/badge/version-3.3.1-blue) ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-informational) ![License](https://img.shields.io/badge/license-commercial-lightgrey)
 
 > This is a product page. This repository contains **no source code** and no installer. Tiếng Việt: [README.md](README.md)
 
@@ -14,6 +14,8 @@ You chat with an AI (Claude, OpenAI Codex or Google Antigravity); the skill runs
 - **Brand-based vault tree:** 6 template vaults (commercial, internal, server, resources, archive…) with a recommendation on where each asset belongs.
 - **Unique product numbers:** numbered by range per type (skill, tool, kit, server), consistent repository names `[<LABEL>_]<BRAND>_<NO>_<Name>`.
 - **Safe Local ↔ GitHub sync:** check → plan → execute; never force-pushes; scans for secrets, oversized files and junk folders before pushing.
+- **Locked push and pull target:** a plan made for one repository can only be pushed to that repository; pulls only come from the repository of the open folder. On any mismatch the skill stops, sends and pulls nothing, and says what differs.
+- **Short-named public repositories:** push repositories such as `my-tool` in a public organization you have declared for a product.
 - **Pre-push report:** the AI shows "what will be pushed, what was checked, how to roll back" and pushes only after you agree.
 - **Repository audit:** reads all your GitHub repositories (including organizations you declare) and draws a vault tree, catalog, mismatches and warnings.
 - **Google Sheet tracker:** 8 tabs written to your own Google account, or exported as CSV for Excel.

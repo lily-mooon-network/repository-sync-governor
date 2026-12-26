@@ -4,7 +4,7 @@
 Mỗi gói đi kèm tệp `.sha256`. Trong PowerShell:
 
 ```powershell
-Get-FileHash .\AGT_032_LILY_Repository_Sync_Governor_TM_v3.3.0.zip -Algorithm SHA256
+Get-FileHash .\AGT_032_LILY_Repository_Sync_Governor_TM_v3.3.1.zip -Algorithm SHA256
 ```
 
 So số in ra với số trong tệp `.sha256`. Khác nhau → không dùng, báo nhà phát hành.
@@ -26,7 +26,7 @@ Báo riêng qua kênh trong [SUPPORT.md](SUPPORT.md), không đăng công khai t
 Each package comes with a `.sha256` file. In PowerShell:
 
 ```powershell
-Get-FileHash .\AGT_032_LILY_Repository_Sync_Governor_TM_v3.3.0.zip -Algorithm SHA256
+Get-FileHash .\AGT_032_LILY_Repository_Sync_Governor_TM_v3.3.1.zip -Algorithm SHA256
 ```
 
 Compare the printed value with the one in the `.sha256` file. If they differ, do not use the file and tell the publisher.

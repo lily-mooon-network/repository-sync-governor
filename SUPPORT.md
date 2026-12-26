@@ -6,7 +6,7 @@
 - Giờ trả lời: 9:00–18:00, thứ Hai đến thứ Sáu (giờ Việt Nam), trừ ngày lễ. Thường trả lời trong 1 ngày làm việc.
 
 ## Khi báo lỗi, gửi kèm
-- Phiên bản skill (dòng đầu tệp `SKILL.md`, ví dụ `3.3.0`).
+- Phiên bản skill (dòng đầu tệp `SKILL.md`, ví dụ `3.3.1`).
 - Windows bao nhiêu, nền tảng AI đang dùng (Claude, Codex, Antigravity).
 - Câu báo lỗi (`message`) và mã lỗi trong kết quả JSON, ảnh chụp nếu có.
 
@@ -24,7 +24,7 @@
 - Hours: 9:00–18:00 Monday to Friday (Vietnam time, UTC+7), except public holidays. Replies usually within 1 business day.
 
 ## When reporting a bug, include
-- The skill version (first line of `SKILL.md`, for example `3.3.0`).
+- The skill version (first line of `SKILL.md`, for example `3.3.1`).
 - Your Windows version and the AI platform you use (Claude, Codex, Antigravity).
 - The error text (`message`) and error code from the JSON output, with a screenshot if you have one.
 

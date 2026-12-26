@@ -2,7 +2,7 @@
 
 Trợ lý AI giữ cho mọi kho mã của Bạn có tên thống nhất, đồng bộ an toàn với GitHub và sẵn sàng công khai hay bán khi Bạn muốn.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-3.3.0-blue) ![Nền tảng](https://img.shields.io/badge/Windows-10%20%7C%2011-informational) ![Giấy phép](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-th%C6%B0%C6%A1ng%20m%E1%BA%A1i-lightgrey)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-3.3.1-blue) ![Nền tảng](https://img.shields.io/badge/Windows-10%20%7C%2011-informational) ![Giấy phép](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-th%C6%B0%C6%A1ng%20m%E1%BA%A1i-lightgrey)
 
 > Đây là trang giới thiệu. Repo này **không chứa mã nguồn** và không có tệp cài đặt. English: [README.en.md](README.en.md)
 
@@ -14,6 +14,8 @@ Bạn chat với AI (Claude, OpenAI Codex hoặc Google Antigravity), skill ch�
 - **Cây kho theo thương hiệu:** 6 kho mẫu (thương mại, nội bộ, server, tài nguyên, lưu trữ…), kiến nghị nên để tài sản vào kho nào.
 - **Số sản phẩm không trùng:** cấp số theo dải từng loại (skill, tool, kit, server), tên repo thống nhất `[<NHÃN>_]<BRAND>_<STT>_<Tên>`.
 - **Đồng bộ an toàn Local ↔ GitHub:** kiểm tra → lập kế hoạch → thực thi; không force push; quét secret, tệp quá cỡ và thư mục rác trước khi đẩy.
+- **Chốt đích đẩy và kéo:** kế hoạch lập cho repo nào chỉ đẩy được lên repo đó; kéo về chỉ từ đúng repo của thư mục đang mở. Lệch thì dừng, không gửi và không kéo gì, và nói rõ lệch ở đâu.
+- **Repo công khai tên ngắn:** đẩy được repo kiểu `my-tool` trong tổ chức công khai Bạn đã khai cho một sản phẩm.
 - **Báo cáo trước khi đẩy:** AI trình bảng "sẽ đẩy gì, kiểm gì, quay lại thế nào" và chỉ đẩy khi Bạn đồng ý.
 - **Kiểm kho:** đọc toàn bộ GitHub của Bạn (cả các tổ chức Bạn khai), vẽ cây kho, danh mục, chỗ lệch và cảnh báo.
 - **Bảng theo dõi Google Sheet:** 8 tab ghi trên tài khoản Google của chính Bạn, hoặc xuất CSV mở bằng Excel.

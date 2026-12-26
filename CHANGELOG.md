@@ -2,6 +2,14 @@
 
 Tóm tắt những gì người dùng thấy khác đi ở mỗi bản. The English text follows each version.
 
+## 3.3.1 — 2026-12-26
+- **Nên cập nhật nếu Bạn dùng 3.3.0 trở về trước qua công cụ MCP.** Các bản đó có thể đẩy nhầm sang kho khác của Bạn khi kho kia chưa có nhánh, và có thể kéo mã từ một địa chỉ khác với repo của thư mục đang mở. Cập nhật xong thì mở lại nền tảng AI và lập lại các kế hoạch cũ.
+- Kế hoạch ghi luôn repo, địa chỉ và nhánh đích; đẩy hoặc kéo lệch đích thì dừng, không gửi và không kéo gì, kèm câu tiếng Việt nói rõ lệch ở đâu.
+- Công cụ MCP từ chối cấu hình Git chạy lệnh lạ, đổi đường mạng và thư mục có hook, giống dòng lệnh.
+- Đẩy được repo công khai tên ngắn (như `my-tool`) trong tổ chức công khai đã khai cho một sản phẩm.
+- Các lệnh in tiếng Việt chạy được trên mọi máy Windows, không cần chỉnh bảng mã.
+- *EN: **update if you use 3.3.0 or earlier through the MCP tools.** Those versions could push to another of your repositories when it had no branch yet, and could pull code from an address other than the open folder's repository. After updating, reopen your AI platform and recreate old plans. Plans now record the target repository, address and branch; a push or pull that does not match stops, sends and pulls nothing, and says what differs. The MCP tools refuse Git settings that run unknown commands or redirect traffic, and folders with hooks, as the command line does. Short-named public repositories (such as `my-tool`) can be pushed in a public organization declared for a product. Commands that print Vietnamese now work on any Windows PC without changing the code page.*
+
 ## 3.3.0 — 2026-12-25
 - Biết tổ chức GitHub: khai tổ chức của Bạn một lần; kiểm kho đọc cả repo trong tổ chức; bảng Google Sheet có thêm dòng cho từng tổ chức.
 - Kiểm trước khi công khai hỏi Bạn đặt repo vào tổ chức nào, kèm kiến nghị, không tự chọn.
